@@ -1,5 +1,5 @@
 - load image
-https://stackoverflow.com/questions/33369832/read-multiple-images-on-a-folder-in-opencv-python/43049639
+https://stackoverflow.com/questions/38675389/python-opencv-how-to-load-all-images-from-folder-in-alphabetical-order
 
 - display loaded image
 https://stackoverflow.com/questions/19285562/python-opencv-imread-displaying-image
