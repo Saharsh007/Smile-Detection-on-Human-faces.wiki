@@ -1,0 +1,2 @@
+- There is a github feature named Project where we can manage the whole repo
+- to add issues to a project there is a button below Assignees.
